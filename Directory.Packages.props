@@ -9,7 +9,7 @@
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
-    <PackageVersion Include="Bogus" Version="35.6.1" />
+    <PackageVersion Include="Bogus" Version="35.6.5" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
   </ItemGroup>
 
@@ -24,14 +24,14 @@
     <PackageVersion Include="Tamp.Components" Version="1.21.1" />
     <PackageVersion Include="Tamp.Components.NetCli.V10" Version="1.21.1" />
     <PackageVersion Include="Tamp.SonarScanner.V10" Version="0.1.0" />
-    <PackageVersion Include="Tamp.Testcontainers.V4" Version="0.1.0" />
+    <PackageVersion Include="Tamp.Testcontainers.V4" Version="0.2.1" />
   </ItemGroup>
 
   <ItemGroup Label="Testcontainers â€” adjacent-container library backbone">
-    <PackageVersion Include="Testcontainers" Version="4.11.0" />
-    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.11.0" />
-    <PackageVersion Include="Testcontainers.Azurite" Version="4.11.0" />
-    <PackageVersion Include="Testcontainers.ServiceBus" Version="4.11.0" />
+    <PackageVersion Include="Testcontainers" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.Azurite" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.ServiceBus" Version="4.17.0" />
   </ItemGroup>
 
   <ItemGroup Label="Transitive security pins — SSH.NET pulled transitively via Testcontainers; 2025.1.0 carries GHSA-mggc-4xg6-vcxf / GHSA-q939-rpr3-3284 (NU1903).">
