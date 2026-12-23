@@ -7,6 +7,18 @@ versions follow [SemVer](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-23 - Testcontainers 4.17
+
+### Changed
+
+- **`Tamp.AdjacentContainer.Local` depends on Testcontainers 4.17.0** (was 4.11.0): `Testcontainers`, `Testcontainers.PostgreSql`, `Testcontainers.Azurite` and `Testcontainers.ServiceBus`. A project that pins one of these below 4.17.0 itself gets a package downgrade error (NU1605) on restore; raise the pin or drop it.
+
+- **`Tamp.AdjacentContainer.Local` depends on `Tamp.Testcontainers.V4` 0.2.1** (was 0.1.0). That version runs `docker info` by the absolute path of the `docker` it resolves on `PATH`, instead of handing a bare `docker` to the OS to look up again at launch.
+
+- Built against Tamp 1.21.2 (was 1.21.0) and Microsoft.SourceLink.GitHub 11.0.101. Nothing in this package's behaviour changes with either.
+
+No API change in `Tamp.AdjacentContainer` or `Tamp.AdjacentContainer.Local`.
+
 ## [0.3.0] - 2026-11-20 - .NET 11 in, .NET 8 and .NET 9 out
 
 ### Changed
