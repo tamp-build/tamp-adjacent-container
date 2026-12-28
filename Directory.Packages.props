@@ -24,7 +24,7 @@
     <PackageVersion Include="Tamp.Components" Version="1.21.2" />
     <PackageVersion Include="Tamp.Components.NetCli.V10" Version="1.21.2" />
     <PackageVersion Include="Tamp.SonarScanner.V10" Version="0.4.0" />
-    <PackageVersion Include="Tamp.Testcontainers.V4" Version="0.2.1" />
+    <PackageVersion Include="Tamp.Testcontainers.V4" Version="0.2.2" />
   </ItemGroup>
 
   <ItemGroup Label="Testcontainers â€” adjacent-container library backbone">
